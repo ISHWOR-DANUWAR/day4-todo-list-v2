@@ -1,0 +1,21 @@
+PROGRAM STARTS
+     ↓
+Does tasks.json exist?
+     ↓ Yes              ↓ No
+Load tasks from file    Start with empty list
+     ↓
+Show menu (same as v1)
+     ↓
+User picks action
+     ↓
+Add / Delete / View (same functions as v1)
+     ↓
+After Add or Delete → save_tasks() writes to file
+     ↓
+Loop back to menu
+     ↓
+User quits
+     ↓
+PROGRAM ENDS — tasks.json still exists on disk
+     ↓
+User runs program again → loads from file → tasks are still there
